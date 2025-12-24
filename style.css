@@ -384,38 +384,44 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 /* ========================================= */
-/* 4. CONTACT PAGE STYLES                    */
+/* 4. CONTACT PAGE STYLES                 */
 /* ========================================= */
 .contact-hero { 
-    position: relative; height: 50vh; min-height: 400px; 
+    position: relative; 
+    height: 50vh; 
+    min-height: 400px; 
     background-image: url('https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1950&q=80');
-    background-size: cover; background-position: center; 
-    display: flex; align-items: center; justify-content: center;
-    color: white; padding-top: 80px; width: 100%; 
+    background-size: cover; 
+    background-position: center; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    color: white; 
+    padding-top: 80px; 
+    width: 100%; 
 }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(5, 5, 5, 0.8), rgba(5, 5, 5, 0.5)); }
-.hero-content { position: relative; z-index: 2; }
+.hero-content { position: relative; z-index: 2; text-align: center; padding: 0 20px; }
 .hero-text { color: #e5e7eb; font-size: 1.1rem; line-height: 1.6; }
 
-/* Layout */
-.contact-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 60px; margin-top: 20px; }
+/* Layout - Default Desktop */
+.contact-layout { 
+    display: grid; 
+    grid-template-columns: 1.5fr 1fr; 
+    gap: 60px; 
+    margin-top: 20px; 
+    width: 100%;
+}
 
 /* Form Styles */
-/* Contact Form Box Styling */
 .contact-form-wrapper { 
     background: var(--bg-card); 
-    padding: 40px;  /* Added substantial spacing inside the box */
-    border-radius: 12px; /* Smooth corners */
-    border: 1px solid var(--border-color); /* Definition for Dark Mode */
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05); /* Subtle depth */
+    padding: 40px;  
+    border-radius: 12px; 
+    border: 1px solid var(--border-color); 
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05); 
 }
 
-/* Mobile Responsive adjustment */
-@media (max-width: 768px) {
-    .contact-form-wrapper {
-        padding: 25px; /* Less padding on mobile screens */
-    }
-}
 .contact-form-wrapper h2 { color: var(--theme-text); margin-bottom: 10px; }
 .contact-form-wrapper p { color: var(--theme-text-muted); margin-bottom: 30px; }
 
@@ -426,19 +432,69 @@ img { max-width: 100%; height: auto; display: block; }
 .contact-form input, 
 .contact-form select, 
 .contact-form textarea { 
-    width: 100%; padding: 12px 15px; 
+    width: 100%; 
+    padding: 12px 15px; 
     border: 1px solid var(--border-color); 
-    border-radius: 8px; font-size: 1rem; 
+    border-radius: 8px; 
+    font-size: 1rem; 
     transition: var(--transition); 
     background: var(--bg-input); 
     color: var(--theme-text); 
+    box-sizing: border-box; /* Ensures padding doesn't overflow width */
 }
 
 .contact-form input:focus, 
 .contact-form select:focus, 
 .contact-form textarea:focus { 
-    outline: none; border-color: var(--primary-orange); 
+    outline: none; 
+    border-color: var(--primary-orange); 
     box-shadow: 0 0 0 3px rgba(255, 87, 34, 0.1); 
+}
+
+/* ========================================= */
+/* RESPONSIVE STYLES                         */
+/* ========================================= */
+
+/* Tablet (Max Width: 992px) */
+@media (max-width: 992px) {
+    .contact-layout {
+        gap: 30px; /* Reduce gap between form and sidebar */
+    }
+}
+
+/* Mobile (Max Width: 768px) */
+@media (max-width: 768px) {
+    /* 1. Stack the Grid Layout */
+    .contact-layout {
+        grid-template-columns: 1fr; /* Switch to single column */
+        gap: 40px;
+        margin-top: 0;
+    }
+
+    /* 2. Adjust Hero Section */
+    .contact-hero {
+        height: auto;
+        min-height: 300px;
+        padding: 100px 20px 60px 20px; /* Adjust padding for mobile header */
+    }
+
+    /* 3. Adjust Form Wrapper Padding */
+    .contact-form-wrapper {
+        padding: 25px; 
+    }
+
+    /* 4. Stack Form Rows (e.g., First Name / Last Name) */
+    .form-row {
+        flex-direction: column; /* Stack inputs vertically */
+        gap: 0; /* Let form-group margin handle spacing */
+    }
+
+    /* 5. Ensure Inputs are easy to tap */
+    .contact-form input, 
+    .contact-form select, 
+    .contact-form textarea {
+        font-size: 16px; /* Prevents auto-zoom on iOS */
+    }
 }
 
 /* Dark Mode Specific Fixes for Inputs */
