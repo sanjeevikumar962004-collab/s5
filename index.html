@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly - Logistics OS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="light-mode">
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i data-lucide="box"></i></div>
+                <span>Stackly<span style="color: var(--primary-orange);"> Supplychain</span></span>
+            </a>
+
+            <div class="nav-links">
+                <div class="dropdown">
+                    <div class="dropdown-trigger">
+                       <a href="index.html" class="active">Home</a>  <i data-lucide="chevron-down" style="width: 16px; margin-left: 4px;"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="./home2.html">Home2</a>
+                    </div>
+                </div>
+                <a href="./aboutus.html">About Us</a>
+                <a href="./services.html">Services</a>
+                <a href="./dashboard.html">Dashboard</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-btn" id="theme-toggle" title="Switch Theme">
+                    <i data-lucide="moon"></i>
+                </button>
+                <a href="./login.html" class="btn btn-primary btn-login">Login</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn"><i data-lucide="menu"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU (FIXED STRUCTURE) -->
+    <div class="mobile-menu hidden" id="mobile-menu">
+        
+        <!-- Home Item with Dropdown -->
+        <div class="mobile-item-wrapper">
+            <div class="mobile-item-header">
+                <a href="./index.html">Home</a>
+                <button class="mobile-dropdown-btn" id="mobile-home-toggle">
+                    <i data-lucide="chevron-down"></i>
+                </button>
+            </div>
+            <!-- Submenu (Hidden by default) -->
+            <div class="mobile-submenu hidden" id="mobile-home-submenu">
+                <a href="./home2.html">Home2</a>
+            </div>
+        </div>
+
+        <a href="./aboutus.html">About Us</a>
+        <a href="./services.html">Services</a>
+        <a href="./dashboard.html">Dashboard</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./login.html" style="color: var(--primary-orange);">Login</a>
+    </div>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero-cloud">
+        <div class="aurora-blob"></div>
+        <div class="container cloud-layout">
+            <div class="cloud-text">
+                <div style="display:inline-flex; align-items:center; gap:6px; color:var(--primary-orange); font-weight:700; font-size:0.85rem; margin-bottom:20px; background:rgba(255,87,34,0.1); padding:5px 12px; border-radius:20px;">
+                    <span style="width:8px; height:8px; background:var(--primary-orange); border-radius:50%;"></span> Live Network
+                </div>
+                <h1>Move atoms like <br> <span style="color:var(--primary-orange);">bits.</span></h1>
+                <p>The first logistics operating system built for the API economy. Automated freight, warehousing, and last-mile delivery in one dashboard.</p>
+                <div class="btn-icon-group">
+                    <a href="./contact.html" class="btn btn-primary">Start Shipping</a>
+                    <a href="#pipeline" class="btn btn-outline">
+                        <i data-lucide="cpu" style="width:18px; margin-right:8px;"></i> API Docs
+                    </a>
+                </div>
+            </div>
+            <div class="cloud-visual">
+                <div class="cloud-card c1">
+                    <div class="cc-icon"><i data-lucide="zap"></i></div>
+                    <div><div class="cc-title">Instant Quotes</div><div class="cc-sub">Real-time pricing via API.</div></div>
+                </div>
+                <div class="cloud-card c2">
+                    <div style="font-size:2.5rem; font-weight:800; color:var(--theme-text);">99.9%</div>
+                    <div class="cc-sub" style="margin-bottom:15px;">SLA Uptime</div>
+                    <div class="cc-icon" style="margin:0; background:var(--theme-bg); border-radius:50%;"><i data-lucide="activity"></i></div>
+                </div>
+                <div class="cloud-card c3">
+                    <div class="cc-icon"><i data-lucide="globe"></i></div>
+                    <div><div class="cc-title">Global Reach</div><div class="cc-sub">120+ Countries served.</div><div class="mini-map"><div class="map-dot"></div></div></div>
+                </div>
+                <div class="cloud-card c4">
+                    <div class="cc-icon"><i data-lucide="shield-check"></i></div>
+                    <div><div class="cc-title">Secure Cargo</div><div class="cc-sub">Insured & Tracked.</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. DIGITAL PIPELINE -->
+    <section id="pipeline" class="pipeline-section">
+        <div class="container">
+            <div class="section-head">
+                <h2>The Digital Pipeline</h2>
+                <p>Your supply chain, visualized and automated from start to finish.</p>
+            </div>
+            <div class="pipeline-container">
+                <div class="pipeline-step">
+                    <div class="step-icon-wrap"><div class="step-badge">1</div><i data-lucide="upload-cloud"></i></div>
+                    <h3>Ingest</h3><p>Connect your Shopify, Amazon, or ERP. Orders sync instantly.</p>
+                </div>
+                <div class="pipeline-step">
+                    <div class="step-icon-wrap"><div class="step-badge">2</div><i data-lucide="cpu"></i></div>
+                    <h3>Optimize</h3><p>AI selects the fastest carrier and cheapest route automatically.</p>
+                </div>
+                <div class="pipeline-step">
+                    <div class="step-icon-wrap"><div class="step-badge">3</div><i data-lucide="package-check"></i></div>
+                    <h3>Pack</h3><p>Robotic warehouses pick and pack orders with 99.9% accuracy.</p>
+                </div>
+                <div class="pipeline-step">
+                    <div class="step-icon-wrap"><div class="step-badge">4</div><i data-lucide="truck"></i></div>
+                    <h3>Deliver</h3><p>Last-mile injection into local networks for 2-day delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TABS: OPERATING SYSTEM -->
+    <section class="tabs-section">
+        <div class="container">
+            <div class="section-head">
+                <h2>The Operating System</h2>
+                <p>One platform to manage your entire physical infrastructure.</p>
+            </div>
+            <div class="tabs-wrapper">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-tab="tab-1">01. Integration <i data-lucide="arrow-right" class="tab-arrow"></i></button>
+                    <button class="tab-btn" data-tab="tab-2">02. Warehousing <i data-lucide="arrow-right" class="tab-arrow"></i></button>
+                    <button class="tab-btn" data-tab="tab-3">03. Analytics <i data-lucide="arrow-right" class="tab-arrow"></i></button>
+                    <button class="tab-btn" data-tab="tab-4">04. Returns <i data-lucide="arrow-right" class="tab-arrow"></i></button>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="tab-1">
+                        <div class="pane-image"><img src="./ct.webp" alt="Integration"></div>
+                        <div class="pane-text"><h3>Plug & Play Connectivity</h3><p>Connect your Shopify, WooCommerce, or Custom ERP in seconds. Orders flow automatically to the nearest warehouse with stock, reducing transit times by 40%.</p></div>
+                    </div>
+                    <div class="tab-pane" id="tab-2">
+                        <div class="pane-image"><img src="./ci.webp" alt="Warehousing"></div>
+                        <div class="pane-text"><h3>Robotic Fulfillment</h3><p>Our network utilizes autonomous mobile robots (AMRs) to pick and pack orders with 99.9% accuracy. Scale from 10 to 10,000 orders a day instantly.</p></div>
+                    </div>
+                    <div class="tab-pane" id="tab-3">
+                        <div class="pane-image"><img src="./commercial.webp" alt="Analytics"></div>
+                        <div class="pane-text"><h3>Real-Time Intelligence</h3><p>Track inventory levels, shipping costs, and delivery performance in real-time. Our dashboard gives you the data you need to optimize margins.</p></div>
+                    </div>
+                    <div class="tab-pane" id="tab-4">
+                        <div class="pane-image"><img src="./hero1.webp" alt="Returns"></div>
+                        <div class="pane-text"><h3>Automated Returns</h3><p>Turn returns into a competitive advantage. Generate QR codes for customers and get items restocked and ready for resale within 24 hours.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INFRASTRUCTURE MAP -->
+    <section class="infra-section">
+        <div class="container">
+            <div class="infra-header">
+                <h2>Infrastructure for Scale</h2>
+                <p>Hover over our key nodes to see live capacity.</p>
+            </div>
+            <div class="map-wrapper">
+                <div class="map-lines">
+                    <svg width="100%" height="100%" preserveAspectRatio="none">
+                        <path d="M200,200 Q400,100 550,250" /> 
+                        <path d="M550,250 Q700,400 850,200" />
+                        <path d="M200,200 Q300,400 550,250" />
+                    </svg>
+                </div>
+                <div class="infra-node" style="top: 30%; left: 18%;">
+                    <div class="node-dot"></div>
+                    <div class="node-card">
+                        <h4><i data-lucide="building-2" style="width:18px; color:var(--primary-orange);"></i> NA Hub (New York)</h4>
+                        <p>Primary sorting facility for North American imports and exports.</p>
+                        <div class="node-stats">
+                            <div class="n-stat"><span>Latency</span><strong>12ms</strong></div>
+                            <div class="n-stat"><span>Capacity</span><strong>98%</strong></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="infra-node" style="top: 40%; left: 50%;">
+                    <div class="node-dot"></div>
+                    <div class="node-card">
+                        <h4><i data-lucide="plane" style="width:18px; color:var(--primary-orange);"></i> EU Gateway (London)</h4>
+                        <p>High-speed air freight link connecting US and Asian markets.</p>
+                        <div class="node-stats">
+                            <div class="n-stat"><span>Flights</span><strong>24/day</strong></div>
+                            <div class="n-stat"><span>Status</span><strong>Active</strong></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="infra-node" style="top: 35%; left: 78%;">
+                    <div class="node-dot"></div>
+                    <div class="node-card">
+                        <h4><i data-lucide="container" style="width:18px; color:var(--primary-orange);"></i> APAC Hub (Singapore)</h4>
+                        <p>Automated deep-sea container terminal and fulfillment center.</p>
+                        <div class="node-stats">
+                            <div class="n-stat"><span>Volume</span><strong>4.2M</strong></div>
+                            <div class="n-stat"><span>Robots</span><strong>500+</strong></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="infra-node" style="top: 65%; left: 35%;">
+                    <div class="node-dot"></div>
+                    <div class="node-card">
+                        <h4><i data-lucide="truck" style="width:18px; color:var(--primary-orange);"></i> Local Fleet</h4>
+                        <p>Electric vehicle fleet for same-day urban delivery.</p>
+                        <div class="node-stats">
+                            <div class="n-stat"><span>Coverage</span><strong>50 Cities</strong></div>
+                            <div class="n-stat"><span>Eco</span><strong>100%</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+  <a href="index.html" class="logo">
+                <div class="logo-icon"><i data-lucide="box"></i></div>
+                <span>Stackly<span style="color: var(--primary-orange);"> Supplychain</span></span>
+            </a>
+                    <p style="color: #9ca3af; margin-bottom: 20px;">Powering efficient, automated logistics for businesses that scale.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-icon"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-icon"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="./services.html">Residential Moving</a></li>
+                        <li><a href="./services.html">Commercial Relocation</a></li>
+                        <li><a href="./services.html">Warehousing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./aboutus.html">About Us</a></li>
+                        <li><a href="./dashboard.html">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i data-lucide="map-pin" style="width: 16px; margin-right: 8px;"></i> 123 Logistics, Chennai</li>
+                        <li><i data-lucide="phone" style="width: 16px; margin-right: 8px;"></i> +1 (505) 173-4567</li>
+                        <li><i data-lucide="mail" style="width: 16px; margin-right: 8px;"></i> hello@Stackly.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Stackly Supplychain. All rights reserved.</p>
+                <div>
+                    <a href="#" style="margin-right: 20px;">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
