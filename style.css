@@ -94,7 +94,7 @@ img { max-width: 100%; height: auto; display: block; }
     border-bottom: 1px solid var(--theme-border); 
     transition: var(--transition); height: 80px; display: flex; align-items: center; 
 }
-.navbar.scrolled { height: 70px; box-shadow: var(--theme-shadow); }
+.navbar.scrolled { height: 80px; box-shadow: var(--theme-shadow); }
 
 .nav-container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--theme-text); font-size: 1.25rem; font-weight: 800; }
